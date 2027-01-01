@@ -1,0 +1,49 @@
+%PDF-1.7
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /AcroForm 5 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 1 /Kids [3 0 R] >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 510 330] /Resources << /Font << /Helv 4 0 R >> >> /Contents 8 0 R /Annots [6 0 R 7 0 R] >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Fields [6 0 R 7 0 R] /CO [7 0 R] /DR << /Font << /Helv 4 0 R >> >> /DA (/Helv 17 Tf 0 g) /NeedAppearances true >>
+endobj
+6 0 obj
+<< /Type /Annot /Subtype /Widget /P 3 0 R /FT /Tx /F 4 /DA (/Helv 17 Tf 0 g) /V () /DV () /BS << /W 0 >> /Rect [41 173 376 204] /T (OrderCode) /TU (Order code) >>
+endobj
+7 0 obj
+<< /Type /Annot /Subtype /Widget /P 3 0 R /FT /Tx /F 4 /DA (/Helv 17 Tf 0 g) /V () /DV () /BS << /W 0 >> /Rect [41 97 376 128] /T (OrderNumber) /TU (Order number) /Ff 1 /AA << /C << /S /JavaScript /JS (var groups = AFExtractNums\(this.getField\("OrderCode"\).valueAsString\); event.value = groups && groups.length ? groups[0] : "";) >> >> >>
+endobj
+8 0 obj
+<< /Length 418 >>
+stream
+BT /Helv 20 Tf 38 287 Td (Order reference) Tj ET
+BT /Helv 12 Tf 38 253 Td (Enter INV-123, press Enter, then replace it with N/A and press Enter again.) Tj ET
+BT /Helv 13 Tf 38 216 Td (Order code) Tj ET
+BT /Helv 13 Tf 38 140 Td (Order number \(calculated\)) Tj ET
+BT /Helv 11 Tf 38 52 Td (The calculated field should be blank for a code with no digits.) Tj ET
+0.32 0.38 0.47 RG 1 w 38 171 341 35 re S 38 95 341 35 re S
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000074 00000 n 
+0000000131 00000 n 
+0000000281 00000 n 
+0000000378 00000 n 
+0000000511 00000 n 
+0000000689 00000 n 
+0000001046 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+1514
+%%EOF
